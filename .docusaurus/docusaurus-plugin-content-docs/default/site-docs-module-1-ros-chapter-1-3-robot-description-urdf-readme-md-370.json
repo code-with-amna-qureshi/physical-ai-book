@@ -1,0 +1,24 @@
+{
+  "id": "module-1-ros/chapter-1-3-robot-description-urdf/README",
+  "title": "Robot Description (URDF)",
+  "description": "URDF (Unified Robot Description Format) is an XML-based format used in ROS to describe robot models. It defines the physical and visual properties of a robot, including links, joints, and their relationships.",
+  "source": "@site/docs/module-1-ros/chapter-1-3-robot-description-urdf/README.md",
+  "sourceDirName": "module-1-ros/chapter-1-3-robot-description-urdf",
+  "slug": "/module-1-ros/chapter-1-3-robot-description-urdf/",
+  "permalink": "/bookofai/module-1-ros/chapter-1-3-robot-description-urdf/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/HAROON-TRADERS/bookofai/edit/main/docs/module-1-ros/chapter-1-3-robot-description-urdf/README.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "rclpy: Python to Robot Bridge",
+    "permalink": "/bookofai/module-1-ros/chapter-1-2-rclpy-python-bridge/"
+  },
+  "next": {
+    "title": "ROS 2 Components Entity Documentation",
+    "permalink": "/bookofai/module-1-ros/components"
+  }
+}

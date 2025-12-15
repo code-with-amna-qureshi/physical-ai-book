@@ -1,0 +1,15 @@
+{
+  "id": "formatting-standards",
+  "title": "Documentation Formatting Standards",
+  "description": "This document outlines the formatting standards and templates to be used throughout the Physical AI & Humanoid Robotics book to ensure consistency across all chapters.",
+  "source": "@site/docs/formatting-standards.md",
+  "sourceDirName": ".",
+  "slug": "/formatting-standards",
+  "permalink": "/bookofai/formatting-standards",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/HAROON-TRADERS/bookofai/edit/main/docs/formatting-standards.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

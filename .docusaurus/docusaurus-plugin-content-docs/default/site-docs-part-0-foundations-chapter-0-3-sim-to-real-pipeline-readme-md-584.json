@@ -1,0 +1,24 @@
+{
+  "id": "part-0-foundations/chapter-0-3-sim-to-real-pipeline/README",
+  "title": "The Sim-to-Real Pipeline",
+  "description": "The Sim-to-Real pipeline is a crucial methodology in robotics that allows for safe, efficient, and cost-effective development and testing of robotic algorithms. This approach enables development in simulation before deployment on real hardware.",
+  "source": "@site/docs/part-0-foundations/chapter-0-3-sim-to-real-pipeline/README.md",
+  "sourceDirName": "part-0-foundations/chapter-0-3-sim-to-real-pipeline",
+  "slug": "/part-0-foundations/chapter-0-3-sim-to-real-pipeline/",
+  "permalink": "/bookofai/part-0-foundations/chapter-0-3-sim-to-real-pipeline/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/HAROON-TRADERS/bookofai/edit/main/docs/part-0-foundations/chapter-0-3-sim-to-real-pipeline/README.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Sensors & Hardware Basics",
+    "permalink": "/bookofai/part-0-foundations/chapter-0-2-sensors-hardware-basics/"
+  },
+  "next": {
+    "title": "Physical AI Concepts",
+    "permalink": "/bookofai/part-0-foundations/concepts"
+  }
+}

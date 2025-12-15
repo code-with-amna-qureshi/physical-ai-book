@@ -1,0 +1,24 @@
+{
+  "id": "part-0-foundations/concepts",
+  "title": "Physical AI Concepts",
+  "description": "This document defines the core concepts of Physical AI following the data model specification.",
+  "source": "@site/docs/part-0-foundations/concepts.md",
+  "sourceDirName": "part-0-foundations",
+  "slug": "/part-0-foundations/concepts",
+  "permalink": "/bookofai/part-0-foundations/concepts",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/HAROON-TRADERS/bookofai/edit/main/docs/part-0-foundations/concepts.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "The Sim-to-Real Pipeline",
+    "permalink": "/bookofai/part-0-foundations/chapter-0-3-sim-to-real-pipeline/"
+  },
+  "next": {
+    "title": "ROS 2 Core Concepts",
+    "permalink": "/bookofai/module-1-ros/chapter-1-1-ros-2-core-concepts/"
+  }
+}

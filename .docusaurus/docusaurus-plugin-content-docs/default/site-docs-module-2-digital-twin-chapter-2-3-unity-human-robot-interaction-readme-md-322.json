@@ -1,0 +1,24 @@
+{
+  "id": "module-2-digital-twin/chapter-2-3-unity-human-robot-interaction/README",
+  "title": "Unity for Human-Robot Interaction",
+  "description": "Unity is a powerful 3D development platform that can be used for creating high-fidelity simulations and visualization environments for human-robot interaction. Its real-time rendering capabilities and extensive asset ecosystem make it well-suited for creating immersive robot simulation experiences.",
+  "source": "@site/docs/module-2-digital-twin/chapter-2-3-unity-human-robot-interaction/README.md",
+  "sourceDirName": "module-2-digital-twin/chapter-2-3-unity-human-robot-interaction",
+  "slug": "/module-2-digital-twin/chapter-2-3-unity-human-robot-interaction/",
+  "permalink": "/bookofai/module-2-digital-twin/chapter-2-3-unity-human-robot-interaction/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/HAROON-TRADERS/bookofai/edit/main/docs/module-2-digital-twin/chapter-2-3-unity-human-robot-interaction/README.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Sensor Simulation",
+    "permalink": "/bookofai/module-2-digital-twin/chapter-2-2-sensor-simulation/"
+  },
+  "next": {
+    "title": "Digital Twin Consistency Verification",
+    "permalink": "/bookofai/module-2-digital-twin/consistency_verification"
+  }
+}

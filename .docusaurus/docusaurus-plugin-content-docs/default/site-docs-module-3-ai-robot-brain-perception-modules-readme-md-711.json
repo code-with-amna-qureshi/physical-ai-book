@@ -1,0 +1,24 @@
+{
+  "id": "module-3-ai-robot-brain/perception-modules/README",
+  "title": "Perception Modules",
+  "description": "",
+  "source": "@site/docs/module-3-ai-robot-brain/perception-modules/README.md",
+  "sourceDirName": "module-3-ai-robot-brain/perception-modules",
+  "slug": "/module-3-ai-robot-brain/perception-modules/",
+  "permalink": "/bookofai/module-3-ai-robot-brain/perception-modules/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/HAROON-TRADERS/bookofai/edit/main/docs/module-3-ai-robot-brain/perception-modules/README.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 3-3: Navigation for Humanoids",
+    "permalink": "/bookofai/module-3-ai-robot-brain/chapter-3-3-navigation-for-humanoids/"
+  },
+  "next": {
+    "title": "Chapter 4-1: Voice to Action",
+    "permalink": "/bookofai/module-4-vla/chapter-4-1-voice-to-action/"
+  }
+}

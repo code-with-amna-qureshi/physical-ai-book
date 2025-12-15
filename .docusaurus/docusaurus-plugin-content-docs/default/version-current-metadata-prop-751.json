@@ -1,0 +1,344 @@
+{
+  "pluginId": "default",
+  "version": "current",
+  "label": "Next",
+  "banner": null,
+  "badge": false,
+  "noIndex": false,
+  "className": "docs-version-current",
+  "isLast": true,
+  "docsSidebars": {
+    "tutorialSidebar": [
+      {
+        "type": "category",
+        "label": "Part 0: Foundations",
+        "items": [
+          {
+            "type": "link",
+            "label": "What Is Physical AI?",
+            "href": "/bookofai/part-0-foundations/chapter-0-1-what-is-physical-ai/",
+            "docId": "part-0-foundations/chapter-0-1-what-is-physical-ai/README",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Sensors & Hardware Basics",
+            "href": "/bookofai/part-0-foundations/chapter-0-2-sensors-hardware-basics/",
+            "docId": "part-0-foundations/chapter-0-2-sensors-hardware-basics/README",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "The Sim-to-Real Pipeline",
+            "href": "/bookofai/part-0-foundations/chapter-0-3-sim-to-real-pipeline/",
+            "docId": "part-0-foundations/chapter-0-3-sim-to-real-pipeline/README",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Physical AI Concepts",
+            "href": "/bookofai/part-0-foundations/concepts",
+            "docId": "part-0-foundations/concepts",
+            "unlisted": false
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      },
+      {
+        "type": "category",
+        "label": "Module 1: Robotic Nervous System (ROS 2)",
+        "items": [
+          {
+            "type": "link",
+            "label": "ROS 2 Core Concepts",
+            "href": "/bookofai/module-1-ros/chapter-1-1-ros-2-core-concepts/",
+            "docId": "module-1-ros/chapter-1-1-ros-2-core-concepts/README",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "rclpy: Python to Robot Bridge",
+            "href": "/bookofai/module-1-ros/chapter-1-2-rclpy-python-bridge/",
+            "docId": "module-1-ros/chapter-1-2-rclpy-python-bridge/README",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Robot Description (URDF)",
+            "href": "/bookofai/module-1-ros/chapter-1-3-robot-description-urdf/",
+            "docId": "module-1-ros/chapter-1-3-robot-description-urdf/README",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "ROS 2 Components Entity Documentation",
+            "href": "/bookofai/module-1-ros/components",
+            "docId": "module-1-ros/components",
+            "unlisted": false
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      },
+      {
+        "type": "category",
+        "label": "Module 2: Digital Twin (Gazebo & Unity)",
+        "items": [
+          {
+            "type": "link",
+            "label": "Gazebo Simulation",
+            "href": "/bookofai/module-2-digital-twin/chapter-2-1-gazebo-simulation/",
+            "docId": "module-2-digital-twin/chapter-2-1-gazebo-simulation/README",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Sensor Simulation",
+            "href": "/bookofai/module-2-digital-twin/chapter-2-2-sensor-simulation/",
+            "docId": "module-2-digital-twin/chapter-2-2-sensor-simulation/README",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Unity for Human-Robot Interaction",
+            "href": "/bookofai/module-2-digital-twin/chapter-2-3-unity-human-robot-interaction/",
+            "docId": "module-2-digital-twin/chapter-2-3-unity-human-robot-interaction/README",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Digital Twin Consistency Verification",
+            "href": "/bookofai/module-2-digital-twin/consistency_verification",
+            "docId": "module-2-digital-twin/consistency_verification",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Simulation Environments Entity Documentation",
+            "href": "/bookofai/module-2-digital-twin/environments",
+            "docId": "module-2-digital-twin/environments",
+            "unlisted": false
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      },
+      {
+        "type": "category",
+        "label": "Module 3: AI Robot Brain",
+        "items": [
+          {
+            "type": "link",
+            "label": "Chapter 3-1: Isaac Sim Photoreal Digital Twin",
+            "href": "/bookofai/module-3-ai-robot-brain/chapter-3-1-isaac-sim-photoreal-digital-twin/",
+            "docId": "module-3-ai-robot-brain/chapter-3-1-isaac-sim-photoreal-digital-twin/README",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Chapter 3-2: Isaac ROS Accelerated Perception",
+            "href": "/bookofai/module-3-ai-robot-brain/chapter-3-2-isaac-ros-accelerated-perception/",
+            "docId": "module-3-ai-robot-brain/chapter-3-2-isaac-ros-accelerated-perception/README",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Chapter 3-3: Navigation for Humanoids",
+            "href": "/bookofai/module-3-ai-robot-brain/chapter-3-3-navigation-for-humanoids/",
+            "docId": "module-3-ai-robot-brain/chapter-3-3-navigation-for-humanoids/README",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Perception Modules",
+            "href": "/bookofai/module-3-ai-robot-brain/perception-modules/",
+            "docId": "module-3-ai-robot-brain/perception-modules/README",
+            "unlisted": false
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      },
+      {
+        "type": "category",
+        "label": "Module 4: VLA",
+        "items": [
+          {
+            "type": "link",
+            "label": "Chapter 4-1: Voice to Action",
+            "href": "/bookofai/module-4-vla/chapter-4-1-voice-to-action/",
+            "docId": "module-4-vla/chapter-4-1-voice-to-action/README",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Chapter 4-2: LLM Cognitive Planning",
+            "href": "/bookofai/module-4-vla/chapter-4-2-llm-cognitive-planning/",
+            "docId": "module-4-vla/chapter-4-2-llm-cognitive-planning/README",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Chapter 4-3: Capstone Autonomous Humanoid",
+            "href": "/bookofai/module-4-vla/chapter-4-3-capstone-autonomous-humanoid/",
+            "docId": "module-4-vla/chapter-4-3-capstone-autonomous-humanoid/README",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Voice Components",
+            "href": "/bookofai/module-4-vla/voice-components/",
+            "docId": "module-4-vla/voice-components/README",
+            "unlisted": false
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      }
+    ]
+  },
+  "docs": {
+    "environment-configuration": {
+      "id": "environment-configuration",
+      "title": "Environment Configuration",
+      "description": "This document outlines the configuration required for the development and deployment environment for the Physical AI & Humanoid Robotics book examples."
+    },
+    "formatting-standards": {
+      "id": "formatting-standards",
+      "title": "Documentation Formatting Standards",
+      "description": "This document outlines the formatting standards and templates to be used throughout the Physical AI & Humanoid Robotics book to ensure consistency across all chapters."
+    },
+    "home": {
+      "id": "home",
+      "title": "Welcome to the Book of AI",
+      "description": "Welcome! This documentation will guide you through all modules:"
+    },
+    "module-1-ros/chapter-1-1-ros-2-core-concepts/README": {
+      "id": "module-1-ros/chapter-1-1-ros-2-core-concepts/README",
+      "title": "ROS 2 Core Concepts",
+      "description": "ROS 2 (Robot Operating System 2) is a flexible framework for writing robot software. It's a collection of tools, libraries, and conventions that aim to simplify the task of creating complex and robust robot behavior across a wide variety of robot platforms.",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-1-ros/chapter-1-2-rclpy-python-bridge/README": {
+      "id": "module-1-ros/chapter-1-2-rclpy-python-bridge/README",
+      "title": "rclpy: Python to Robot Bridge",
+      "description": "rclpy is the Python client library for ROS 2. It provides a pure Python implementation of the ROS 2 client library, allowing Python developers to create ROS 2 nodes, publish and subscribe to topics, provide services, and interact with actions.",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-1-ros/chapter-1-3-robot-description-urdf/README": {
+      "id": "module-1-ros/chapter-1-3-robot-description-urdf/README",
+      "title": "Robot Description (URDF)",
+      "description": "URDF (Unified Robot Description Format) is an XML-based format used in ROS to describe robot models. It defines the physical and visual properties of a robot, including links, joints, and their relationships.",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-1-ros/components": {
+      "id": "module-1-ros/components",
+      "title": "ROS 2 Components Entity Documentation",
+      "description": "This document describes the ROS 2 components following the data model specification.",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-2-digital-twin/chapter-2-1-gazebo-simulation/README": {
+      "id": "module-2-digital-twin/chapter-2-1-gazebo-simulation/README",
+      "title": "Gazebo Simulation",
+      "description": "Gazebo is a powerful 3D simulation environment for robotics that provides high-fidelity physics simulation, realistic rendering, and a wide variety of sensors. It's essential for developing and testing robotic systems in a safe, controlled environment before deploying to real hardware.",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-2-digital-twin/chapter-2-2-sensor-simulation/README": {
+      "id": "module-2-digital-twin/chapter-2-2-sensor-simulation/README",
+      "title": "Sensor Simulation",
+      "description": "Sensor simulation is a critical component of robotics simulation that allows for testing algorithms and control systems without physical hardware. Accurate sensor simulation bridges the gap between virtual and real environments, enabling safer and more cost-effective development.",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-2-digital-twin/chapter-2-3-unity-human-robot-interaction/README": {
+      "id": "module-2-digital-twin/chapter-2-3-unity-human-robot-interaction/README",
+      "title": "Unity for Human-Robot Interaction",
+      "description": "Unity is a powerful 3D development platform that can be used for creating high-fidelity simulations and visualization environments for human-robot interaction. Its real-time rendering capabilities and extensive asset ecosystem make it well-suited for creating immersive robot simulation experiences.",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-2-digital-twin/consistency_verification": {
+      "id": "module-2-digital-twin/consistency_verification",
+      "title": "Digital Twin Consistency Verification",
+      "description": "This document explains how to verify consistency between URDF models and their simulation representations.",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-2-digital-twin/environments": {
+      "id": "module-2-digital-twin/environments",
+      "title": "Simulation Environments Entity Documentation",
+      "description": "This document describes the simulation environments following the data model specification.",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-3-ai-robot-brain/chapter-3-1-isaac-sim-photoreal-digital-twin/README": {
+      "id": "module-3-ai-robot-brain/chapter-3-1-isaac-sim-photoreal-digital-twin/README",
+      "title": "Chapter 3-1: Isaac Sim Photoreal Digital Twin",
+      "description": "",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-3-ai-robot-brain/chapter-3-2-isaac-ros-accelerated-perception/README": {
+      "id": "module-3-ai-robot-brain/chapter-3-2-isaac-ros-accelerated-perception/README",
+      "title": "Chapter 3-2: Isaac ROS Accelerated Perception",
+      "description": "",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-3-ai-robot-brain/chapter-3-3-navigation-for-humanoids/README": {
+      "id": "module-3-ai-robot-brain/chapter-3-3-navigation-for-humanoids/README",
+      "title": "Chapter 3-3: Navigation for Humanoids",
+      "description": "",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-3-ai-robot-brain/perception-modules/README": {
+      "id": "module-3-ai-robot-brain/perception-modules/README",
+      "title": "Perception Modules",
+      "description": "",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-4-vla/chapter-4-1-voice-to-action/README": {
+      "id": "module-4-vla/chapter-4-1-voice-to-action/README",
+      "title": "Chapter 4-1: Voice to Action",
+      "description": "",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-4-vla/chapter-4-2-llm-cognitive-planning/README": {
+      "id": "module-4-vla/chapter-4-2-llm-cognitive-planning/README",
+      "title": "Chapter 4-2: LLM Cognitive Planning",
+      "description": "",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-4-vla/chapter-4-3-capstone-autonomous-humanoid/README": {
+      "id": "module-4-vla/chapter-4-3-capstone-autonomous-humanoid/README",
+      "title": "Chapter 4-3: Capstone Autonomous Humanoid",
+      "description": "",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-4-vla/voice-components/README": {
+      "id": "module-4-vla/voice-components/README",
+      "title": "Voice Components",
+      "description": "",
+      "sidebar": "tutorialSidebar"
+    },
+    "part-0-foundations/chapter-0-1-what-is-physical-ai/README": {
+      "id": "part-0-foundations/chapter-0-1-what-is-physical-ai/README",
+      "title": "What Is Physical AI?",
+      "description": "Physical AI represents an approach to artificial intelligence that is fundamentally grounded in the physical world. Unlike traditional AI systems that operate primarily in digital spaces, Physical AI systems must interact with, understand, and manipulate the physical environment in real-time.",
+      "sidebar": "tutorialSidebar"
+    },
+    "part-0-foundations/chapter-0-2-sensors-hardware-basics/README": {
+      "id": "part-0-foundations/chapter-0-2-sensors-hardware-basics/README",
+      "title": "Sensors & Hardware Basics",
+      "description": "Robots require a variety of sensors to perceive their environment and hardware components to interact with it. Understanding these components is crucial for developing effective robotic systems.",
+      "sidebar": "tutorialSidebar"
+    },
+    "part-0-foundations/chapter-0-3-sim-to-real-pipeline/README": {
+      "id": "part-0-foundations/chapter-0-3-sim-to-real-pipeline/README",
+      "title": "The Sim-to-Real Pipeline",
+      "description": "The Sim-to-Real pipeline is a crucial methodology in robotics that allows for safe, efficient, and cost-effective development and testing of robotic algorithms. This approach enables development in simulation before deployment on real hardware.",
+      "sidebar": "tutorialSidebar"
+    },
+    "part-0-foundations/concepts": {
+      "id": "part-0-foundations/concepts",
+      "title": "Physical AI Concepts",
+      "description": "This document defines the core concepts of Physical AI following the data model specification.",
+      "sidebar": "tutorialSidebar"
+    }
+  }
+}

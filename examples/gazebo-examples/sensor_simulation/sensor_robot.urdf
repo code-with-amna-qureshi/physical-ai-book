@@ -1,0 +1,3 @@
+# Sensor Simulation Examples
+
+This example demonstrates how to simulate various sensors (LiDAR, RGB-D, IMU) in Gazebo.

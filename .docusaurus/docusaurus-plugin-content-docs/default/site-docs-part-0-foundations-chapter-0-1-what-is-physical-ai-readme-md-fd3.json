@@ -1,0 +1,20 @@
+{
+  "id": "part-0-foundations/chapter-0-1-what-is-physical-ai/README",
+  "title": "What Is Physical AI?",
+  "description": "Physical AI represents an approach to artificial intelligence that is fundamentally grounded in the physical world. Unlike traditional AI systems that operate primarily in digital spaces, Physical AI systems must interact with, understand, and manipulate the physical environment in real-time.",
+  "source": "@site/docs/part-0-foundations/chapter-0-1-what-is-physical-ai/README.md",
+  "sourceDirName": "part-0-foundations/chapter-0-1-what-is-physical-ai",
+  "slug": "/part-0-foundations/chapter-0-1-what-is-physical-ai/",
+  "permalink": "/bookofai/part-0-foundations/chapter-0-1-what-is-physical-ai/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/HAROON-TRADERS/bookofai/edit/main/docs/part-0-foundations/chapter-0-1-what-is-physical-ai/README.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "next": {
+    "title": "Sensors & Hardware Basics",
+    "permalink": "/bookofai/part-0-foundations/chapter-0-2-sensors-hardware-basics/"
+  }
+}

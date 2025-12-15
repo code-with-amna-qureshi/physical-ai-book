@@ -1,0 +1,24 @@
+{
+  "id": "module-2-digital-twin/chapter-2-2-sensor-simulation/README",
+  "title": "Sensor Simulation",
+  "description": "Sensor simulation is a critical component of robotics simulation that allows for testing algorithms and control systems without physical hardware. Accurate sensor simulation bridges the gap between virtual and real environments, enabling safer and more cost-effective development.",
+  "source": "@site/docs/module-2-digital-twin/chapter-2-2-sensor-simulation/README.md",
+  "sourceDirName": "module-2-digital-twin/chapter-2-2-sensor-simulation",
+  "slug": "/module-2-digital-twin/chapter-2-2-sensor-simulation/",
+  "permalink": "/bookofai/module-2-digital-twin/chapter-2-2-sensor-simulation/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/HAROON-TRADERS/bookofai/edit/main/docs/module-2-digital-twin/chapter-2-2-sensor-simulation/README.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Gazebo Simulation",
+    "permalink": "/bookofai/module-2-digital-twin/chapter-2-1-gazebo-simulation/"
+  },
+  "next": {
+    "title": "Unity for Human-Robot Interaction",
+    "permalink": "/bookofai/module-2-digital-twin/chapter-2-3-unity-human-robot-interaction/"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "module-2-digital-twin/environments",
+  "title": "Simulation Environments Entity Documentation",
+  "description": "This document describes the simulation environments following the data model specification.",
+  "source": "@site/docs/module-2-digital-twin/environments.md",
+  "sourceDirName": "module-2-digital-twin",
+  "slug": "/module-2-digital-twin/environments",
+  "permalink": "/bookofai/module-2-digital-twin/environments",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/HAROON-TRADERS/bookofai/edit/main/docs/module-2-digital-twin/environments.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Digital Twin Consistency Verification",
+    "permalink": "/bookofai/module-2-digital-twin/consistency_verification"
+  },
+  "next": {
+    "title": "Chapter 3-1: Isaac Sim Photoreal Digital Twin",
+    "permalink": "/bookofai/module-3-ai-robot-brain/chapter-3-1-isaac-sim-photoreal-digital-twin/"
+  }
+}
