@@ -72,7 +72,7 @@ const config = {
           items: [
             {
               label: 'Book Introduction',
-              to: '/intro',
+              to: '/',
             },
           ],
         },

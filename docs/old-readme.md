@@ -1,5 +1,5 @@
 ---
-id: home
+id: intro
 title: Welcome to the Book of AI
 slug: /
 ---
@@ -15,3 +15,4 @@ Welcome! This documentation will guide you through all modules:
 - **Module 4: VLA**
 
 Use the sidebar to navigate through chapters in each module.
+

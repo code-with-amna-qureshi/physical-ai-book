@@ -67,7 +67,11 @@ Thumbs.db
 
 # Docusaurus temporary files
 .temp/
+.docusaurus/
 
 # Temporary files
 *.tmp
 *.temp
+
+# Docusaurus build output
+build/
