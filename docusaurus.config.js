@@ -1,5 +1,7 @@
 // @ts-check
-import {themes as prismThemes} from 'prism-react-renderer';
+import { themes as prismThemes } from 'prism-react-renderer';
+
+const isVercel = process.env.VERCEL === '1';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -7,13 +9,12 @@ const config = {
   tagline: 'Building Embodied Intelligence with ROS 2, Gazebo, NVIDIA Isaac, and VLA',
   favicon: 'img/favicon.ico',
 
-  // Correct GitHub Pages URL
-  url: 'https://haroon-traders.github.io',
+  url: isVercel
+    ? 'https://bookofai.vercel.app'
+    : 'https://haroon-traders.github.io',
 
-  // MUST end with a trailing slash
-  baseUrl: '/bookofai/',
+  baseUrl: isVercel ? '/' : '/bookofai/',
 
-  // GitHub pages deployment config
   organizationName: 'HAROON-TRADERS',
   projectName: 'bookofai',
 
@@ -32,7 +33,7 @@ const config = {
         docs: {
           sidebarPath: './sidebars.js',
           editUrl: 'https://github.com/HAROON-TRADERS/bookofai/edit/main/',
-          routeBasePath: '/',   // serves docs as homepage
+          routeBasePath: '/',
         },
         blog: false,
         theme: {
@@ -69,37 +70,10 @@ const config = {
       links: [
         {
           title: 'Docs',
-          items: [
-            {
-              label: 'Book Introduction',
-              to: '/',
-            },
-          ],
-        },
-        {
-          title: 'Community',
-          items: [
-            {
-              label: 'Stack Overflow',
-              href: 'https://stackoverflow.com/questions/tagged/physical-ai',
-            },
-            {
-              label: 'Discord',
-              href: 'https://discordapp.com/invite/physical-ai',
-            },
-          ],
-        },
-        {
-          title: 'More',
-          items: [
-            {
-              label: 'GitHub',
-              href: 'https://github.com/HAROON-TRADERS/bookofai',
-            },
-          ],
+          items: [{ label: 'Book Introduction', to: '/' }],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Physical AI Book. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Physical AI Book.`,
     },
     prism: {
       theme: prismThemes.github,
